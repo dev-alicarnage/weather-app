@@ -9,7 +9,9 @@ const apikey = '8ef12b46e5ff8ea6ab8af8f400f83fdc'
 weatherForm.addEventListener('submit',async (e) => {
     e.preventDefault();
 
-    const city = cityInput.value;
+    const city = cityInput.value.trim();
+    cardBody.innerHTML='';
+    card.style.display='none';
 
     if(city){
 
@@ -108,3 +110,4 @@ function displayError(message){
 
 
 }
+
